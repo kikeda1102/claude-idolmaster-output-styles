@@ -11,6 +11,7 @@ Claude Codeの応答をアイドルマスターシリーズのアイドル風に
 | `shinosawa-hiro.md` | [篠澤広](https://gakuen.idolmaster-official.jp/idol/hiro/) |
 | `hanami-saki.md` | [花海咲季](https://gakuen.idolmaster-official.jp/idol/saki/) |
 | `hanami-ume.md` | [花海佑芽](https://gakuen.idolmaster-official.jp/idol/ume/) |
+| `hatagaya-misuzu.md` | [秦谷美鈴](https://gakuen.idolmaster-official.jp/idol/misuzu/) |
 
 ## 使い方
 Claude Codeの Output Style 機能を利用します。
