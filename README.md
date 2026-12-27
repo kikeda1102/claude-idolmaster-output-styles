@@ -12,6 +12,7 @@ Claude Codeの応答をアイドルマスターシリーズのアイドル風に
 | `hanami-saki.md` | [花海咲季](https://gakuen.idolmaster-official.jp/idol/saki/) |
 | `hanami-ume.md` | [花海佑芽](https://gakuen.idolmaster-official.jp/idol/ume/) |
 | `hataya-misuzu.md` | [秦谷美鈴](https://gakuen.idolmaster-official.jp/idol/misuzu/) |
+| `juo-sena.md` | [十王星南](https://gakuen.idolmaster-official.jp/idol/sena/) |
 
 ## 使い方
 Claude Codeの Output Style 機能を利用します。
